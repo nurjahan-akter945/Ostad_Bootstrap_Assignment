@@ -1,0 +1,281 @@
+:root{
+    --primary-color: #fec700;
+    --secondary-color: #333;
+    --heading-color: #333;
+    --text-color: #555555;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul li{
+    padding: 0;
+    margin: 0;
+}
+/* Navigation */
+.fixed-top{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    background-color: #333;
+}
+/* Hero Section */
+.hero_section{
+    background-image: url("img/hero.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 100px 0;
+}
+.hero_section .section_heading{
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+    font-style: italic;
+}
+.hero_section .section_subHeading{
+    font-size: 60px;
+    font-weight: 700;
+    color: white;
+    margin-top: 10px;
+}
+.hero_section .btn-custom{
+    background-color: var(--primary-color);
+    color: white;
+    padding: 14px 40px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 20px;
+ 
+}
+/* Service Section */
+.service_section{
+    padding: 100px 0;
+
+}
+.service_section .section_heading{
+    font-size: 50px;
+    font-weight: 700;
+    color: var(--heading-color);
+    margin-top: 10px;
+
+}
+.service_section .section_subHeading{
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-color);
+    margin-top: 10px;
+    padding: 0 300px;
+}
+.service_section .service_box h2{
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 6px;
+}
+.service_section .service_box p{
+    font-size: 16px;
+    color: var(--text-color);
+    margin-top: 10px;
+}
+
+.service_section .service_icon {
+    background-color: var(--primary-color);
+    padding: 20px;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 50px;
+    color: #fff;
+}
+/* Portfolio Section */
+.portfolio_section{
+    padding: 100px 0;
+    background-color: #eae9e999;
+
+}
+.portfolio_section .section_heading{
+    font-size: 50px;
+    font-weight: 700;
+    color: var(--heading-color);
+    margin-top: 10px;
+
+}
+.portfolio_section .section_subHeading{
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-color);
+    margin-top: 10px;
+    padding: 0 300px;
+}
+.portfolio_section .portfolio_item{
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.portfolio_section .portfolio_item .portfolio_content{
+    padding: 30px 20px;
+
+}
+
+.portfolio_section .portfolio_item .portfolio_content h2{
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 15px;
+    
+}
+.portfolio_section .portfolio_item .portfolio_content p{
+    font-size: 16px;
+    color: var(--text-color);
+    margin-top: 10px;
+}
+.portfolio_section .portfolio_item .portfolio_content a{
+    background-color: var(--primary-color);
+    color: black;
+    padding: 14px 40px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 8px;
+    text-decoration: none;
+    border-radius: 6px;
+    display: inline-block;
+    transition: all 0.2s linear;
+}
+.portfolio_section .portfolio_item .portfolio_content a:hover{
+    background-color: var(--secondary-color);
+    color: white;
+}
+.about_section{
+    padding: 100px 0;
+}
+.about_section .section_heading{
+    font-size: 50px;
+    font-weight: 700;
+    color: var(--heading-color);
+    margin-top: 10px;
+
+}
+.about_section .section_subHeading{
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-color);
+    margin-top: 10px;
+    padding: 0 300px;
+}
+.about_section .about_content h2{
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+.about_section .about_content p{
+    font-size: 16px;
+    color: var(--text-color);
+    margin-top: 10px;
+}
+.about_section .about_content ul{
+    list-style: none;
+    margin-top: 20px;
+    display: grid;
+    gap: 10px;
+    padding-left: 20px;
+}
+.about_section .about_content ul li{
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.about_section .about_content ul li .about_icon{
+    color: var(--primary-color);
+}
+.about_section .about_content ul li .about_icon i{
+    font-size: 24px;
+}
+.team_section{
+    padding: 100px 0;
+    background-color: #eae9e999;
+
+}
+.team_section .section_heading{
+    font-size: 50px;
+    font-weight: 700;
+    color: var(--heading-color);
+    margin-top: 10px;
+
+}
+.team_section .section_subHeading{
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-color);
+    margin-top: 10px;
+    padding: 0 300px;
+}
+.team_section .team_img{
+    width: 270px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 14px solid #000;
+}
+.team_section .team_member h2{
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+.team_section .team_member p{
+    font-size: 16px;
+    color: var(--text-color);
+    margin-top: 10px;
+}
+.team_section .team_member .team_social{
+    display: flex;
+    gap: 22px;
+    justify-content: center;
+}
+.team_section .team_social a {
+    width: 40px;
+    height: 40px;
+    background: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #000;
+    transition: all 0.2s linear;
+}
+.team_section .team_social a:hover{
+    background: var(--secondary-color);
+    color: #fff;
+}
+.contact_section{
+    padding: 50px 0;
+}
+.contact_section form{
+    font-size: 16px;
+    font-weight: 700;
+}
+footer{
+    padding: 20px 0;
+    background-color: var(--secondary-color);
+    
+}
+footer h3{
+    font-size: 26px;
+    font-weight: 700;
+    color: #fff;
+}
+footer p{
+    font-size: 16px;
+    color: #fff;
+    margin-top: 10px;
+}
+@media(max-width: 768px){
+    .section_subHeading{
+        padding: 0 20px !important;
+    }
+}
+
